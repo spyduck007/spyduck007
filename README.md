@@ -1,97 +1,25 @@
-<h1 align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com/?lines=INIT_SEQUENCE...;USER:+SPYDUCK007;STATUS:+ONLINE;TARGET:+CTF_DOMINATION&center=true&width=500&height=50&color=00ff00&vCenter=true&font=Fira+Code&size=25" alt="Typing SVG" />
-  </a>
-</h1>
+# Ansh Agrawal
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Security_Clearance-TOP_SECRET-red?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Role-CTF_Player-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Club-TJCSC-purple?style=for-the-badge" />
-</p>
+**I build tools for AI agents and study how software fails.**
 
-<br />
+I'm a senior at TJHSST in Virginia. I like working on the parts of a system where a small decision changes what a user or an agent can do. Lately that's meant tool permissions in an MCP server, streaming between model APIs, and experiments on what models remember across a sequence of instructions.
 
-### Agent Profile: Ansh
+[CTF writeups](https://spyduck007.github.io/ctf/) · [Published research](https://journals.gmu.edu/jssr/article/view/5364) · [Email me](mailto:hsna.agrawal@gmail.com)
 
-```c
-// user_profile.c
-struct User {
-    char name[] = "Ansh";
-    char alias[] = "spyduck007";
-    char school[] = "Thomas Jefferson (TJHSST)";
-    char affiliations[] = "TJCSC (Club Officer/Member)";
-};
+## Start here
 
-// Main mission objectives
-void current_status() {
-    printf("Participating in CTFs & organizing club activities.\n");
-    printf("Diving into Cryptography, Forensics, & Networking.\n");
-    printf("Exploiting Web & Rev challenges.\n");
-}
+- **[Agent MCP](https://github.com/spyduck007/agent-mcp)** · A Python server that brings workspace access, shell commands, Git, and browser sessions under one MCP interface. I worked on tool permissions and how the server splits up those capabilities.
+- **[DeepSeek API](https://github.com/spyduck007/deepseek-api)** · A FastAPI gateway that translates DeepSeek streaming responses into an OpenAI-style API. I worked on tool calling, streaming behavior, and conversation handling.
+- **[Keyhold](https://github.com/spyduck007/Keyhold)** · An encrypted vault prototype with a macOS interface and CLI. The implementation includes password and USB key slots, key rotation, and recovery.
 
-// TODO: Skill Upgrades Required
-char* learning_goals[] = {
-    "Mastering Reverse Engineering (Rev)",
-    "Improving Binary Exploitation (Pwn)",
-    "Creating TJCSC Lectures & Challenges",
-    "Writing better documentation/write-ups"
-};
-```
+## ScavSite
 
-<br />
+I started **ScavSite**, a Django platform used by around **2,000 students** at my school for our scavenger hunt. I worked on it with another developer. Much of my work was on the participant experience, including live leaderboard updates and how students navigate the challenges.
 
-### Operations & Tools
+## Research and CTFs
 
-**CTF Categories:**
-<br/>
-<img src="https://img.shields.io/badge/Cryptography-333?style=flat-square&logo=lock&logoColor=white" />
-<img src="https://img.shields.io/badge/Forensics-333?style=flat-square&logo=linux&logoColor=green" />
-<img src="https://img.shields.io/badge/Network_Security-333?style=flat-square&logo=wireshark&logoColor=blue" />
-<img src="https://img.shields.io/badge/Reverse_Engineering-333?style=flat-square&logo=assemblyscript&logoColor=red" />
+- **Vulnerability detection in C.** During a research internship at George Mason University, I helped reimplement and evaluate parts of VulBG, an existing model for vulnerability detection. Xiaokuan Zhang and I published our [replication study](https://journals.gmu.edu/jssr/article/view/5364). The [code](https://github.com/spyduck007/VulBG) is a fork of the original project.
+- **How models track state.** In independent ML experiments, I compare how models track changes over several instructions and look at where errors start to pile up. I also study post-quantum cryptography.
+- **Capture the flag.** I'm TJCSC vice president and help organize and write challenges for TJCTF. My teams have qualified for the DEF CON CTF Finals twice, in 2025 and 2026. I share [competition results and writeups](https://spyduck007.github.io/ctf/).
 
-**Languages & Shell:**
-<br/>
-<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" />
-
-**The Arsenal:**
-<br/>
-<img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" />
-<img src="https://img.shields.io/badge/NeoVim-57A143?style=for-the-badge&logo=neovim&logoColor=white" />
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-<img src="https://img.shields.io/badge/Ghidra-EE3423?style=for-the-badge&logo=ghidra&logoColor=white" />
-
-<br />
-<br />
-
-### Mission Stats
-
-<div align="center">
-
-<a href="https://github.com/ryo-ma/github-profile-trophy">
-  <img src="https://github-trophies.devomb.com/?username=spyduck007&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1" alt="Trophies" />
-</a>
-
-<br/>
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=spyduck007&theme=tokyonight&hide_border=true&background=0D1117&ring=00FF00&fire=00FF00&currStreakNum=FFFFFF" alt="Streak" />
-
-<br/>
-
-</div>
-
-<br />
-
-### Network Activity
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=spyduck007&bg_color=0D1117&color=00FF00&line=00FF00&point=FFFFFF&hide_border=true" width="100%" />
-
-<p align="center">
-  <br />
-  <a href="https://spyduck007.github.io/ctf">
-    <img src="https://img.shields.io/badge/ACCESS_PORTFOLIO-000?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+I'm open to paid, part-time remote engineering or research work during the school year.
