@@ -1,25 +1,29 @@
-# Ansh Agrawal
+![Ansh Agrawal · @spyduck007 · Developer tools, machine learning and security](art/lake.png)
 
-**I build tools for AI agents and study how software fails.**
+<p align="center"><a href="https://spyduck007.github.io/ctf/"><b>CTF writeups</b></a>　 ·　 <a href="https://journals.gmu.edu/jssr/article/view/5364"><b>Research paper</b></a>　 ·　 <a href="mailto:hsna.agrawal@gmail.com"><b>Email me</b></a></p>
 
-I'm a senior at TJHSST in Virginia. I like working on the parts of a system where a small decision changes what a user or an agent can do. Lately that's meant tool permissions in an MCP server, streaming between model APIs, and experiments on what models remember across a sequence of instructions.
+I'm a senior at TJHSST in Virginia. I build tools for AI agents and study how software fails. Lately I've been thinking about how much access an agent really needs to get its work done.
 
-[CTF writeups](https://spyduck007.github.io/ctf/) · [Published research](https://journals.gmu.edu/jssr/article/view/5364) · [Email me](mailto:hsna.agrawal@gmail.com)
+## <img src="art/build.svg" width="26" align="top" alt=""> Projects
 
-## Start here
+**[Agent MCP](https://github.com/spyduck007/agent-mcp)** · A Python MCP server for files, shell commands, Git and browser sessions. I worked on separating the tools into modules and controlling which ones an agent can use.
 
-- **[Agent MCP](https://github.com/spyduck007/agent-mcp)** · A Python server that brings workspace access, shell commands, Git, and browser sessions under one MCP interface. I worked on tool permissions and how the server splits up those capabilities.
-- **[DeepSeek API](https://github.com/spyduck007/deepseek-api)** · A FastAPI gateway that translates DeepSeek streaming responses into an OpenAI-style API. I worked on tool calling, streaming behavior, and conversation handling.
-- **[Keyhold](https://github.com/spyduck007/Keyhold)** · An encrypted vault prototype with a macOS interface and CLI. The implementation includes password and USB key slots, key rotation, and recovery.
+**[DeepSeek API](https://github.com/spyduck007/deepseek-api)** · A FastAPI gateway that translates DeepSeek responses into an OpenAI-compatible stream. I worked on streaming, tool calls and conversation handling.
 
-## ScavSite
+**[Keyhold](https://github.com/spyduck007/Keyhold)** · An encrypted vault prototype with a macOS app and CLI. It supports password and USB key slots, key rotation and recovery.
 
-I started **ScavSite**, a Django platform used by around **2,000 students** at my school for our scavenger hunt. I worked on it with another developer. Much of my work was on the participant experience, including live leaderboard updates and how students navigate the challenges.
+**ScavSite** · I started a Django platform for our school scavenger hunt, now used by around **2,000 students**. I worked with another developer and focused on the participant interface, from navigating challenges to watching scores change on the live leaderboard.
 
-## Research and CTFs
+## <img src="art/lab.svg" width="26" align="top" alt=""> Research
 
-- **Vulnerability detection in C.** During a research internship at George Mason University, I helped reimplement and evaluate parts of VulBG, an existing model for vulnerability detection. Xiaokuan Zhang and I published our [replication study](https://journals.gmu.edu/jssr/article/view/5364). The [code](https://github.com/spyduck007/VulBG) is a fork of the original project.
-- **How models track state.** In independent ML experiments, I compare how models track changes over several instructions and look at where errors start to pile up. I also study post-quantum cryptography.
-- **Capture the flag.** I'm TJCSC vice president and help organize and write challenges for TJCTF. My teams have qualified for the DEF CON CTF Finals twice, in 2025 and 2026. I share [competition results and writeups](https://spyduck007.github.io/ctf/).
+At **George Mason University**, I helped reimplement and evaluate parts of VulBG, a model for detecting vulnerabilities in C code. Xiaokuan Zhang and I published our [replication study](https://journals.gmu.edu/jssr/article/view/5364). Here's [our fork of VulBG](https://github.com/spyduck007/VulBG).
 
-I'm open to paid, part-time remote engineering or research work during the school year.
+My independent ML experiments ask a simple question. When a model has to keep track of changes across several instructions, where does it first lose track? I also study post-quantum cryptography.
+
+## <img src="art/flag.svg" width="26" align="top" alt=""> Capture the flag
+
+My teams qualified for the **DEF CON CTF Finals in 2025 and 2026**. I'm TJCSC vice president and help organize [TJCTF](https://tjctf.org/) and write challenges. I keep [results and writeups](https://spyduck007.github.io/ctf/) on my site.
+
+---
+
+I'm open to **paid, part-time remote work** in engineering or research during the school year. [Get in touch →](mailto:hsna.agrawal@gmail.com)
